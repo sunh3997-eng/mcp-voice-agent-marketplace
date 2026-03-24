@@ -1,0 +1,122 @@
+[
+  {
+    "id": "cs-001",
+    "name": "客服助手",
+    "nameEn": "Customer Service Agent",
+    "description": "专业零售客服助手，处理订单查询、退换货、投诉处理，7x24小时服务",
+    "descriptionEn": "Professional retail customer service agent handling order queries, returns, complaints, 24/7 service",
+    "industry": "retail",
+    "icon": "🛍️",
+    "mcpTools": ["order_lookup", "refund_processor", "ticket_creator", "product_search", "customer_history"],
+    "voiceConfig": {
+      "provider": "elevenlabs",
+      "voiceStyle": "professional",
+      "language": "zh-CN",
+      "speed": 1.0
+    },
+    "priceTier": "starter",
+    "price": 99,
+    "rating": 4.8,
+    "deployCount": 1247
+  },
+  {
+    "id": "edu-001",
+    "name": "教育辅导",
+    "nameEn": "Education Tutor",
+    "description": "K12智能教育辅导助手，个性化学习路径，支持数学、语文、英语科目",
+    "descriptionEn": "K12 intelligent tutoring assistant with personalized learning paths for math, Chinese, and English",
+    "industry": "education",
+    "icon": "📚",
+    "mcpTools": ["curriculum_search", "quiz_generator", "progress_tracker", "explanation_engine", "homework_helper"],
+    "voiceConfig": {
+      "provider": "azure",
+      "voiceStyle": "friendly",
+      "language": "zh-CN",
+      "speed": 0.9
+    },
+    "priceTier": "professional",
+    "price": 199,
+    "rating": 4.9,
+    "deployCount": 892
+  },
+  {
+    "id": "mh-001",
+    "name": "心理陪伴",
+    "nameEn": "Mental Health Companion",
+    "description": "温暖的心理健康陪伴助手，提供情感支持、压力疏导、冥想引导",
+    "descriptionEn": "Warm mental health companion providing emotional support, stress relief, and meditation guidance",
+    "industry": "healthcare",
+    "icon": "💚",
+    "mcpTools": ["mood_tracker", "meditation_guide", "breathing_exercise", "journal_prompt", "crisis_detection"],
+    "voiceConfig": {
+      "provider": "elevenlabs",
+      "voiceStyle": "calm",
+      "language": "zh-CN",
+      "speed": 0.85
+    },
+    "priceTier": "professional",
+    "price": 249,
+    "rating": 4.7,
+    "deployCount": 634
+  },
+  {
+    "id": "rst-001",
+    "name": "餐厅订餐",
+    "nameEn": "Restaurant Ordering Agent",
+    "description": "智能餐厅订餐助手，菜单查询、座位预订、外卖下单一站式服务",
+    "descriptionEn": "Smart restaurant ordering agent for menu queries, table reservations, and delivery orders",
+    "industry": "food",
+    "icon": "🍜",
+    "mcpTools": ["menu_search", "reservation_system", "order_placement", "payment_processor", "delivery_tracker"],
+    "voiceConfig": {
+      "provider": "google",
+      "voiceStyle": "warm",
+      "language": "zh-CN",
+      "speed": 1.0
+    },
+    "priceTier": "starter",
+    "price": 79,
+    "rating": 4.6,
+    "deployCount": 2156
+  },
+  {
+    "id": "re-001",
+    "name": "房产咨询",
+    "nameEn": "Real Estate Agent",
+    "description": "专业房产咨询助手，房源搜索、价格分析、看房预约、贷款计算",
+    "descriptionEn": "Professional real estate consultant for property search, price analysis, viewing appointments, and loan calculation",
+    "industry": "realestate",
+    "icon": "🏠",
+    "mcpTools": ["property_search", "price_analyzer", "appointment_scheduler", "loan_calculator", "neighborhood_info"],
+    "voiceConfig": {
+      "provider": "azure",
+      "voiceStyle": "professional",
+      "language": "zh-CN",
+      "speed": 0.95
+    },
+    "priceTier": "enterprise",
+    "price": 499,
+    "rating": 4.8,
+    "deployCount": 421
+  },
+  {
+    "id": "fit-001",
+    "name": "健身教练",
+    "nameEn": "Fitness Coach",
+    "description": "AI私人健身教练，制定训练计划、营养建议、实时动作指导",
+    "descriptionEn": "AI personal fitness coach for training plans, nutrition advice, and real-time exercise guidance",
+    "industry": "fitness",
+    "icon": "💪",
+    "mcpTools": ["workout_planner", "nutrition_tracker", "exercise_library", "progress_monitor", "injury_prevention"],
+    "voiceConfig": {
+      "provider": "elevenlabs",
+      "voiceStyle": "energetic",
+      "language": "zh-CN",
+      "speed": 1.1
+    },
+    "priceTier": "professional",
+    "price": 149,
+    "rating": 4.7,
+    "deployCount": 1089
+  }
+]
